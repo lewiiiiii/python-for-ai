@@ -30,3 +30,4 @@ validator.validate_age(18)
 
 print(validator.get_errors())
 # ['Invalid email: bad-email', 'Invalid age: 200', 'Invalid email: another-bad-email']
+#errros was one
